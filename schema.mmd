@@ -1,0 +1,54 @@
+erDiagram
+    dim_date ||--o{ fact_event : "date_sk"
+    dim_person ||--o{ fact_event : "person_sk (SCD2 version)"
+    dim_item ||--o{ fact_event : "item_sk"
+    dim_branch ||--o{ fact_event : "event_branch_sk"
+    dim_branch ||--o{ dim_person : "branch_sk"
+    dim_branch ||--o{ stg_person_change : "new_branch_sk"
+
+    dim_date {
+        int date_sk PK
+        date full_date
+        int year_num
+        int month_num
+        int day_num
+        int quarter_num
+        date month_start
+    }
+    dim_branch {
+        int branch_sk PK
+        string branch_name UK
+    }
+    dim_item {
+        int item_sk PK
+        int source_item_id UK
+        string title
+        string category
+        decimal price
+    }
+    dim_person {
+        int person_sk PK
+        int person_id
+        string name
+        int branch_sk FK
+        string plan
+        date valid_from
+        date valid_to
+        boolean is_current
+    }
+    stg_person_change {
+        int source_change_id PK
+        int person_id
+        int new_branch_sk FK
+        string new_plan
+        date changed_at
+    }
+    fact_event {
+        int event_id PK
+        int date_sk FK
+        int person_sk FK
+        int item_sk FK
+        int event_branch_sk FK
+        int quantity
+        decimal unit_price
+    }
