@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title description">
+  <title id="title">Kitabxana ulduz sxemi</title>
+  <desc id="description">Hadisə faktı tarix, şəxs, element və filial ölçülərinə xarici açarlarla bağlanır. Şəxs ölçüsü SCD2 tarixçəsini saxlayır.</desc>
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #172033; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 16px; fill: #536078; }
+      .entity { fill: #fff; stroke: #71809a; stroke-width: 2; rx: 12; }
+      .fact { fill: #edf5ff; stroke: #315f9d; stroke-width: 3; rx: 14; }
+      .head { fill: #e8eef8; }
+      .facthead { fill: #d7e8ff; }
+      .entityname { font-size: 20px; font-weight: 700; }
+      .field { font-size: 15px; }
+      .key { font-weight: 700; fill: #244c80; }
+      .relation { stroke: #596a85; stroke-width: 2.5; fill: none; }
+      .label { font-size: 13px; fill: #536078; }
+      .note { font-size: 14px; fill: #39465e; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#596a85"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="860" fill="#f7f9fc"/>
+  <text x="600" y="52" text-anchor="middle" class="title">Kitabxana — ulduz sxemi</text>
+  <text x="600" y="80" text-anchor="middle" class="subtitle">Fakt dənəvərliyi: hər sətir generatorun bir event_id hadisəsidir</text>
+
+  <path class="relation" marker-end="url(#arrow)" d="M310 230 L440 365"/>
+  <path class="relation" marker-end="url(#arrow)" d="M890 230 L760 365"/>
+  <path class="relation" marker-end="url(#arrow)" d="M310 540 L440 470"/>
+  <path class="relation" marker-end="url(#arrow)" d="M890 540 L760 470"/>
+  <path class="relation" marker-end="url(#arrow)" d="M310 610 L310 710"/>
+  <text x="350" y="295" class="label">date_sk</text>
+  <text x="805" y="295" class="label">item_sk</text>
+  <text x="350" y="520" class="label">person_sk</text>
+  <text x="800" y="520" class="label">event_branch_sk</text>
+  <text x="322" y="670" class="label">branch_sk</text>
+
+  <g transform="translate(70 130)">
+    <rect class="entity" width="300" height="205"/>
+    <path class="head" d="M12 0 H288 Q300 0 300 12 V48 H0 V12 Q0 0 12 0"/>
+    <text x="18" y="32" class="entityname">dim_date</text>
+    <text x="18" y="78" class="field key">PK  date_sk</text>
+    <text x="18" y="106" class="field">full_date (UNIQUE)</text>
+    <text x="18" y="134" class="field">year_num, month_num, day_num</text>
+    <text x="18" y="162" class="field">quarter_num, month_start</text>
+  </g>
+
+  <g transform="translate(830 130)">
+    <rect class="entity" width="300" height="205"/>
+    <path class="head" d="M12 0 H288 Q300 0 300 12 V48 H0 V12 Q0 0 12 0"/>
+    <text x="18" y="32" class="entityname">dim_item</text>
+    <text x="18" y="78" class="field key">PK  item_sk</text>
+    <text x="18" y="106" class="field">source_item_id (UNIQUE)</text>
+    <text x="18" y="134" class="field">title, category</text>
+    <text x="18" y="162" class="field">price &gt; 0</text>
+  </g>
+
+  <g transform="translate(70 430)">
+    <rect class="entity" width="300" height="205"/>
+    <path class="head" d="M12 0 H288 Q300 0 300 12 V48 H0 V12 Q0 0 12 0"/>
+    <text x="18" y="32" class="entityname">dim_person (SCD2)</text>
+    <text x="18" y="78" class="field key">PK  person_sk</text>
+    <text x="18" y="106" class="field">person_id, name, plan</text>
+    <text x="18" y="134" class="field key">FK  branch_sk</text>
+    <text x="18" y="162" class="field">valid_from, valid_to, is_current</text>
+  </g>
+
+  <g transform="translate(830 430)">
+    <rect class="entity" width="300" height="205"/>
+    <path class="head" d="M12 0 H288 Q300 0 300 12 V48 H0 V12 Q0 0 12 0"/>
+    <text x="18" y="32" class="entityname">dim_branch</text>
+    <text x="18" y="86" class="field key">PK  branch_sk</text>
+    <text x="18" y="120" class="field">branch_name (UNIQUE)</text>
+  </g>
+
+  <g transform="translate(440 330)">
+    <rect class="fact" width="320" height="220"/>
+    <path class="facthead" d="M14 0 H306 Q320 0 320 14 V52 H0 V14 Q0 0 14 0"/>
+    <text x="20" y="35" class="entityname">fact_event</text>
+    <text x="20" y="84" class="field key">PK  event_id</text>
+    <text x="20" y="112" class="field key">FK  date_sk</text>
+    <text x="20" y="140" class="field key">FK  person_sk, item_sk</text>
+    <text x="20" y="168" class="field key">FK  event_branch_sk</text>
+    <text x="20" y="196" class="field">quantity (1–4), unit_price (&gt; 0)</text>
+  </g>
+
+  <g transform="translate(70 710)">
+    <rect class="entity" width="300" height="110"/>
+    <path class="head" d="M12 0 H288 Q300 0 300 12 V45 H0 V12 Q0 0 12 0"/>
+    <text x="18" y="30" class="entityname">stg_person_change</text>
+    <text x="18" y="72" class="field">person_id, new_branch_sk, new_plan, changed_at</text>
+    <text x="18" y="96" class="field">SCD2 yükləmə mənbəyi</text>
+  </g>
+  <text x="600" y="812" text-anchor="middle" class="note">Bu SVG sxemin rəqəmsal köməkçi təsviridir; tapşırığın kağızda əl ilə çəkilmiş sxem tələbini əvəz etmir.</text>
+</svg>

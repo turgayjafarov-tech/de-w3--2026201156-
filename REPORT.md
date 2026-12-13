@@ -14,7 +14,7 @@ Kitabxana oxuculara kitabları seçilmiş filiallarda təqdim edir. Hər hadisə
 
 ## Sxem
 
-Əsas sxem [schema.sql](./schema.sql)-də, Mermaid təsviri [schema.mmd](./schema.mmd)-dədir. Təqdimat üçün bu təsvir kifayət deyil: tapşırığın tələb etdiyi kimi sxemi kağızda əl ilə çəkin, şəklin küncündə adınızı, ID-nizi və tarixi əl yazısı ilə əlavə edin və şəkli repozitoriyaya daxil edin.
+Əsas sxem [schema.sql](./schema.sql)-də, Mermaid təsviri [schema.mmd](./schema.mmd)-də, oxunaqlı rəqəmsal diaqram [schema.svg](./schema.svg)-dədir. Təqdimat üçün rəqəmsal təsvir kifayət deyil: sxemi kağızda əl ilə çəkin, şəklin küncündə adınızı, ID-nizi və tarixi əl yazısı ilə əlavə edin və şəklini repozitoriyaya daxil edin.
 
 ## Yükləmə və sətir sayları
 

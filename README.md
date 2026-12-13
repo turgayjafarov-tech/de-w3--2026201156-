@@ -25,6 +25,8 @@ Skript əvvəlcə indeksi silib anti-join sorğusunu, sonra indeksi yaradıb eyn
 
 Yoxlanmış cədvəl sətir sayları, ilk sorğu nəticələri və indeks ölçməsi `REPORT.md`-də qeyd olunub. Təhvil üçün əl ilə çəkilmiş sxemi və ekran görüntülərini öz kompüterinizdə hazırlayıb əlavə edin.
 
+Həqiqi terminal sübutu hazırlamaq üçün PowerShell-də `.\capture_evidence.ps1` işlədin və nəticəni Snipping Tool ilə ekran görüntüsü kimi `screenshots\` qovluğunda saxlayın. [schema.svg](./schema.svg) əlavə rəqəmsal sxemdir; kağızda əl ilə çəkmək tələbini əvəz etmir.
+
 SCD2 vaxt intervallarının vahid testini işə salmaq üçün:
 
 ```powershell
