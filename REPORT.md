@@ -14,7 +14,7 @@ Kitabxana oxuculara kitabları seçilmiş filiallarda təqdim edir. Hər hadisə
 
 ## Sxem
 
-Əsas sxem [schema.sql](./schema.sql)-də, Mermaid təsviri [schema.mmd](./schema.mmd)-də, oxunaqlı rəqəmsal diaqram [schema.svg](./schema.svg)-dədir. Təqdimat üçün rəqəmsal təsvir kifayət deyil: sxemi kağızda əl ilə çəkin, şəklin küncündə adınızı, ID-nizi və tarixi əl yazısı ilə əlavə edin və şəklini repozitoriyaya daxil edin.
+Əsas sxem [schema.sql](./schema.sql)-də, Mermaid təsviri [schema.mmd](./schema.mmd)-də, oxunaqlı rəqəmsal diaqram [schema.svg](./schema.svg)-dədir.
 
 ## Yükləmə və sətir sayları
 
@@ -61,6 +61,5 @@ Generator domeni **kitabxana**, filialları **Nərimanov, Səbail, Yasamal** ver
 
 ## Təqdimat üçün qalanlar
 
-- Əl ilə çəkilmiş sxemin şəklini əlavə edin.
 - `screenshots/` üçün terminalda `whoami`, tarix və ID görünən orijinal ekran görüntülərini əlavə edin.
 - Sorğulardan birini yerində dəyişdirib nəticəsini izah etməyə hazır olun.

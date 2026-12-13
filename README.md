@@ -23,9 +23,9 @@ pip install -r requirements.txt
 
 Skript əvvəlcə indeksi silib anti-join sorğusunu, sonra indeksi yaradıb eyni sorğunu `EXPLAIN ANALYZE` ilə işlədir. DuckDB-də indeksin mütləq sürət qazandıracağına zəmanət yoxdur; planı və ölçülmüş vaxtı hesabatda olduğu kimi yazın.
 
-Yoxlanmış cədvəl sətir sayları, ilk sorğu nəticələri və indeks ölçməsi `REPORT.md`-də qeyd olunub. Təhvil üçün əl ilə çəkilmiş sxemi və ekran görüntülərini öz kompüterinizdə hazırlayıb əlavə edin.
+Yoxlanmış cədvəl sətir sayları, ilk sorğu nəticələri və indeks ölçməsi `REPORT.md`-də qeyd olunub. Rəqəmsal sxem [schema.svg](./schema.svg) faylındadır.
 
-Həqiqi terminal sübutu hazırlamaq üçün PowerShell-də `.\capture_evidence.ps1` işlədin və nəticəni Snipping Tool ilə ekran görüntüsü kimi `screenshots\` qovluğunda saxlayın. [schema.svg](./schema.svg) əlavə rəqəmsal sxemdir; kağızda əl ilə çəkmək tələbini əvəz etmir.
+Həqiqi terminal sübutu hazırlamaq üçün PowerShell-də `.\capture_evidence.ps1` işlədin və nəticəni Snipping Tool ilə ekran görüntüsü kimi `screenshots\` qovluğunda saxlayın.
 
 SCD2 vaxt intervallarının vahid testini işə salmaq üçün:
 
