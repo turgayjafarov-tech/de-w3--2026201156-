@@ -59,5 +59,4 @@ Generator domeni **kitabxana**, filialları **Nərimanov, Səbail, Yasamal** ver
 
 **İstifadə olunan məsləhətlər:** sxem Mermaid ilə kodlaşdırılıb; aylıq dəyişmə `LAG()` pəncərə funksiyası ilə hesablanıb. SQL üslubu və query planı lokal əmrlərlə yoxlanılır.
 
-## Təqdimat üçün qalanlar
 
