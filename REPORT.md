@@ -61,5 +61,3 @@ Generator domeni **kitabxana**, filialları **Nərimanov, Səbail, Yasamal** ver
 
 ## Təqdimat üçün qalanlar
 
-- `screenshots/` üçün terminalda `whoami`, tarix və ID görünən orijinal ekran görüntülərini əlavə edin.
-- Sorğulardan birini yerində dəyişdirib nəticəsini izah etməyə hazır olun.
